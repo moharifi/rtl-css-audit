@@ -1,0 +1,21 @@
+{
+  "name": "rtl-css-audit",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "exports": "./index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "description": "Flag physical CSS declarations for manual RTL review using PostCSS.",
+  "bin": {
+    "rtl-css-audit": "./cli.js"
+  },
+  "dependencies": {
+    "postcss": "8.5.35"
+  }
+}
